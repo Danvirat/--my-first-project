@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-canvas: #faf7f0;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f4efe4;
+  --border-hairline: #eae2d6;
+  --text-primary: #1f1618;
+  --text-muted: #6e5d61;
+  --accent-primary: #c81e2b;
+  --accent-primary-hover: #a61722;
+  --accent-gold: #f59e0b;
+  --accent-fresh: #15803d;
+  --accent-rotten: #b91c1c;
+}
+
+.dark {
+  --bg-canvas: #16090c;
+  --bg-surface: #211015;
+  --bg-surface-muted: #2b151c;
+  --border-hairline: rgba(255, 243, 214, 0.12);
+  --text-primary: #fff7ea;
+  --text-muted: #cbb7ba;
+  --accent-primary: #fb5a6c;
+  --accent-primary-hover: #ff7585;
+  --accent-gold: #fbbf24;
+  --accent-fresh: #4ade80;
+  --accent-rotten: #f87171;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1), color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Bricolage Grotesque", "Plus Jakarta Sans", sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-comic {
+    font-family: "Bangers", "Bricolage Grotesque", sans-serif;
+    letter-spacing: 0.04em;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.comic-wordmark {
+  font-family: "Bangers", "Bricolage Grotesque", sans-serif;
+  letter-spacing: 0.045em;
+  text-shadow:
+    1px 1px 0 #7f1d1d,
+    2px 2px 0 rgba(31, 22, 24, 0.35);
+}
+
+.dark .comic-wordmark {
+  text-shadow:
+    1px 1px 0 #7f1d1d,
+    2px 2px 0 rgba(0, 0, 0, 0.65);
+}
+
+.dark body,
+.dark p,
+.dark li {
+  letter-spacing: 0.005em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

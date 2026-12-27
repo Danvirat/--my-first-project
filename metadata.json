@@ -1,0 +1,6 @@
+{
+  "name": "Popcorn Planetz",
+  "description": "Watch It. Rate It. Talk About It. An IMDb-inspired cinema database with daily streaks, daily movie update rankings, S-D movie tiers, celebrity rankings, a superheroes hub, threaded reviews, and spoiler watch rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

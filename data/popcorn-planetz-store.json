@@ -1,0 +1,1389 @@
+{
+  "criticProfile": {
+    "displayName": "Maya Lin-Vance",
+    "handle": "@mayareels",
+    "bio": "Film programmer & superhero cinema archivist tracking theater classics, pacing craft, and midnight Watch Room debates.",
+    "favoriteDecade": "2000s"
+  },
+  "dailyUpdate": {
+    "dateLabel": "Dec 5, 2026",
+    "editionNumber": 148,
+    "lastUpdatedAt": "2026-12-05T15:41:34.392Z",
+    "headline": "Gotham noir, desert epics, and Spider-Verse animation lead today’s community surge."
+  },
+  "celebrities": [
+    {
+      "id": "celeb-nolan",
+      "name": "Christopher Nolan",
+      "primaryRole": "Director",
+      "knownFor": "The Dark Knight · Oppenheimer · Inception",
+      "bio": "British-American filmmaker celebrated for practical IMAX spectacle, non-linear screenplays, and elevating comic-book cinema into operatic crime drama.",
+      "birthYear": 1970,
+      "nationality": "British-American",
+      "awardsSummary": "2 Academy Awards · 8 Oscar Nominations",
+      "rankDelta": 1,
+      "upvotes": 184,
+      "starRatings": [
+        9.5,
+        9.8,
+        9.2,
+        9.6,
+        9.4
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "Director & Co-Writer",
+          "movieId": "mov-dark-knight"
+        },
+        {
+          "title": "Inception",
+          "year": 2010,
+          "role": "Director & Writer"
+        },
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "role": "Director & Writer"
+        }
+      ]
+    },
+    {
+      "id": "celeb-ledger",
+      "name": "Heath Ledger",
+      "primaryRole": "Actor",
+      "knownFor": "The Dark Knight · Brokeback Mountain · 10 Things I Hate About You",
+      "bio": "Australian actor whose fearless, transformative physicality and vocal cadence as The Joker redefined antagonistic tension in modern superhero cinema.",
+      "birthYear": 1979,
+      "nationality": "Australian",
+      "awardsSummary": "Academy Award Winner · Golden Globe Winner",
+      "rankDelta": 2,
+      "upvotes": 212,
+      "starRatings": [
+        9.9,
+        9.8,
+        9.7,
+        9.9,
+        9.6
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "The Joker",
+          "movieId": "mov-dark-knight"
+        },
+        {
+          "title": "Brokeback Mountain",
+          "year": 2005,
+          "role": "Ennis Del Mar"
+        },
+        {
+          "title": "A Knight’s Tale",
+          "year": 2001,
+          "role": "William Thatcher"
+        }
+      ]
+    },
+    {
+      "id": "celeb-villeneuve",
+      "name": "Denis Villeneuve",
+      "primaryRole": "Director",
+      "knownFor": "Dune: Part Two · Arrival · Blade Runner 2049",
+      "bio": "Quebecois auteur known for monumental architectural framing, tactile soundscapes, and deeply human science-fiction world-building.",
+      "birthYear": 1967,
+      "nationality": "Canadian",
+      "awardsSummary": "4 Academy Award Nominations · BAFTA Winner",
+      "rankDelta": 0,
+      "upvotes": 168,
+      "starRatings": [
+        9.4,
+        9.3,
+        9.5,
+        9.1,
+        9.4
+      ],
+      "notableCredits": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "role": "Director & Co-Writer",
+          "movieId": "mov-dune-two"
+        },
+        {
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "role": "Director"
+        },
+        {
+          "title": "Arrival",
+          "year": 2016,
+          "role": "Director"
+        }
+      ]
+    },
+    {
+      "id": "celeb-rdj",
+      "name": "Robert Downey Jr.",
+      "primaryRole": "Actor",
+      "knownFor": "Iron Man · Oppenheimer · Zodiac",
+      "bio": "Charismatic American performer whose razor-sharp improvisation as Tony Stark launched the modern interconnected superhero era before earning Oscar gold in drama.",
+      "birthYear": 1965,
+      "nationality": "American",
+      "awardsSummary": "Academy Award Winner · 3 Golden Globes",
+      "rankDelta": 1,
+      "upvotes": 175,
+      "starRatings": [
+        9.2,
+        9.4,
+        9,
+        9.3,
+        9.5
+      ],
+      "notableCredits": [
+        {
+          "title": "Iron Man",
+          "year": 2008,
+          "role": "Tony Stark / Iron Man",
+          "movieId": "mov-iron-man"
+        },
+        {
+          "title": "Avengers: Endgame",
+          "year": 2019,
+          "role": "Tony Stark"
+        },
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "role": "Lewis Strauss"
+        }
+      ]
+    },
+    {
+      "id": "celeb-zendaya",
+      "name": "Zendaya",
+      "primaryRole": "Actor",
+      "knownFor": "Dune: Part Two · Challengers · Spider-Man: No Way Home",
+      "bio": "Emmy-winning screen presence bringing grounded skepticism and emotional gravity to blockbuster sci-fi and contemporary character dramas.",
+      "birthYear": 1996,
+      "nationality": "American",
+      "awardsSummary": "2 Primetime Emmy Awards · Golden Globe Winner",
+      "rankDelta": 3,
+      "upvotes": 162,
+      "starRatings": [
+        9,
+        8.9,
+        9.2,
+        9.1,
+        8.8
+      ],
+      "notableCredits": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "role": "Chani",
+          "movieId": "mov-dune-two"
+        },
+        {
+          "title": "Challengers",
+          "year": 2024,
+          "role": "Tashi Duncan"
+        },
+        {
+          "title": "Spider-Man: Homecoming",
+          "year": 2017,
+          "role": "MJ"
+        }
+      ]
+    },
+    {
+      "id": "celeb-bale",
+      "name": "Christian Bale",
+      "primaryRole": "Actor",
+      "knownFor": "The Dark Knight · American Psycho · The Prestige",
+      "bio": "Chameleonic actor renowned for intense physical preparation and dual-identity precision across crime epics, thrillers, and superhero trilogies.",
+      "birthYear": 1974,
+      "nationality": "British",
+      "awardsSummary": "Academy Award Winner · 2 Golden Globes",
+      "rankDelta": -1,
+      "upvotes": 149,
+      "starRatings": [
+        9.1,
+        9.3,
+        8.9,
+        9,
+        9.2
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "Bruce Wayne / Batman",
+          "movieId": "mov-dark-knight"
+        },
+        {
+          "title": "The Prestige",
+          "year": 2006,
+          "role": "Alfred Borden"
+        },
+        {
+          "title": "The Fighter",
+          "year": 2010,
+          "role": "Dicky Eklund"
+        }
+      ]
+    },
+    {
+      "id": "celeb-bong",
+      "name": "Bong Joon-ho",
+      "primaryRole": "Director",
+      "knownFor": "Parasite · Memories of Murder · Snowpiercer",
+      "bio": "South Korean master of tonal whiplash, blending razor-sharp class satire, suspense, and architectural blocking into globally beloved cinema.",
+      "birthYear": 1969,
+      "nationality": "South Korean",
+      "awardsSummary": "4 Academy Awards · Palme d’Or Winner",
+      "rankDelta": 1,
+      "upvotes": 156,
+      "starRatings": [
+        9.5,
+        9.6,
+        9.4,
+        9.3,
+        9.5
+      ],
+      "notableCredits": [
+        {
+          "title": "Parasite",
+          "year": 2019,
+          "role": "Director & Co-Writer",
+          "movieId": "mov-parasite"
+        },
+        {
+          "title": "Memories of Murder",
+          "year": 2003,
+          "role": "Director"
+        },
+        {
+          "title": "Mother",
+          "year": 2009,
+          "role": "Director"
+        }
+      ]
+    },
+    {
+      "id": "celeb-chalamet",
+      "name": "Timothée Chalamet",
+      "primaryRole": "Actor",
+      "knownFor": "Dune: Part Two · Call Me by Your Name · Wonka",
+      "bio": "Versatile lead actor balancing quiet vulnerability with commanding prophetic intensity across intimate indie films and sweeping sci-fi epics.",
+      "birthYear": 1995,
+      "nationality": "American-French",
+      "awardsSummary": "2 Academy Award Nominations · SAG Winner",
+      "rankDelta": 2,
+      "upvotes": 144,
+      "starRatings": [
+        8.8,
+        9.1,
+        9,
+        8.7,
+        9.2
+      ],
+      "notableCredits": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "role": "Paul Atreides",
+          "movieId": "mov-dune-two"
+        },
+        {
+          "title": "Little Women",
+          "year": 2019,
+          "role": "Laurie"
+        },
+        {
+          "title": "Call Me by Your Name",
+          "year": 2017,
+          "role": "Elio Perlman"
+        }
+      ]
+    },
+    {
+      "id": "celeb-freeman",
+      "name": "Morgan Freeman",
+      "primaryRole": "Actor",
+      "knownFor": "The Shawshank Redemption · Se7en · Million Dollar Baby",
+      "bio": "Iconic screen narrator and dramatic anchor whose warmth, gravitas, and understated wisdom defined 1990s cinema.",
+      "birthYear": 1937,
+      "nationality": "American",
+      "awardsSummary": "Academy Award Winner · AFI Life Achievement",
+      "rankDelta": -1,
+      "upvotes": 138,
+      "starRatings": [
+        9.4,
+        9.2,
+        9.3,
+        9.5,
+        9.1
+      ],
+      "notableCredits": [
+        {
+          "title": "The Shawshank Redemption",
+          "year": 1994,
+          "role": "Ellis Boyd \"Red\" Redding",
+          "movieId": "mov-shawshank"
+        },
+        {
+          "title": "Se7en",
+          "year": 1995,
+          "role": "Detective Somerset"
+        },
+        {
+          "title": "Unforgiven",
+          "year": 1992,
+          "role": "Ned Logan"
+        }
+      ]
+    },
+    {
+      "id": "celeb-pattinson",
+      "name": "Robert Pattinson",
+      "primaryRole": "Actor",
+      "knownFor": "The Batman · The Lighthouse · Good Time",
+      "bio": "Fearless character-driven leading man equally magnetic in gritty nocturnal superhero noir and uncompromising auteur cinema.",
+      "birthYear": 1986,
+      "nationality": "British",
+      "awardsSummary": "Saturn Award Nominee · Gotham Award Nominee",
+      "rankDelta": 1,
+      "upvotes": 129,
+      "starRatings": [
+        8.7,
+        8.9,
+        8.6,
+        9,
+        8.8
+      ],
+      "notableCredits": [
+        {
+          "title": "The Batman",
+          "year": 2022,
+          "role": "Bruce Wayne / Batman",
+          "movieId": "mov-the-batman"
+        },
+        {
+          "title": "The Lighthouse",
+          "year": 2019,
+          "role": "Thomas Howard"
+        },
+        {
+          "title": "Tenet",
+          "year": 2020,
+          "role": "Neil"
+        }
+      ]
+    },
+    {
+      "id": "celeb-steinfeld",
+      "name": "Hailee Steinfeld",
+      "primaryRole": "Actor",
+      "knownFor": "Spider-Man: Into the Spider-Verse · True Grit · Hawkeye",
+      "bio": "Oscar-nominated performer bringing soulful comedic timing and emotional punch to both live-action heroines and Spider-Gwen.",
+      "birthYear": 1996,
+      "nationality": "American",
+      "awardsSummary": "Academy Award Nominee · Critics Choice Winner",
+      "rankDelta": 2,
+      "upvotes": 121,
+      "starRatings": [
+        8.9,
+        9.1,
+        8.8,
+        9,
+        8.7
+      ],
+      "notableCredits": [
+        {
+          "title": "Spider-Man: Into the Spider-Verse",
+          "year": 2018,
+          "role": "Gwen Stacy / Spider-Woman",
+          "movieId": "mov-spider-verse"
+        },
+        {
+          "title": "True Grit",
+          "year": 2010,
+          "role": "Mattie Ross"
+        },
+        {
+          "title": "The Edge of Seventeen",
+          "year": 2016,
+          "role": "Nadine"
+        }
+      ]
+    },
+    {
+      "id": "celeb-ford",
+      "name": "Harrison Ford",
+      "primaryRole": "Actor",
+      "knownFor": "Blade Runner · Raiders of the Lost Ark · The Fugitive",
+      "bio": "Legendary screen star who anchored genre-defining 1980s sci-fi noir and adventure epics with dry wit and weathered vulnerability.",
+      "birthYear": 1942,
+      "nationality": "American",
+      "awardsSummary": "Academy Award Nominee · Honorary Palme d’Or",
+      "rankDelta": -2,
+      "upvotes": 132,
+      "starRatings": [
+        9,
+        9.1,
+        8.8,
+        9.2,
+        8.9
+      ],
+      "notableCredits": [
+        {
+          "title": "Blade Runner",
+          "year": 1982,
+          "role": "Rick Deckard",
+          "movieId": "mov-blade-runner"
+        },
+        {
+          "title": "Raiders of the Lost Ark",
+          "year": 1981,
+          "role": "Indiana Jones"
+        },
+        {
+          "title": "Blade Runner 2049",
+          "year": 2017,
+          "role": "Rick Deckard"
+        }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": "mov-dark-knight",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "decade": "2000s",
+      "director": "Christopher Nolan",
+      "writers": [
+        "Jonathan Nolan",
+        "Christopher Nolan"
+      ],
+      "cast": [
+        {
+          "name": "Christian Bale",
+          "role": "Bruce Wayne / Batman",
+          "celebrityId": "celeb-bale"
+        },
+        {
+          "name": "Heath Ledger",
+          "role": "The Joker",
+          "celebrityId": "celeb-ledger"
+        },
+        {
+          "name": "Aaron Eckhart",
+          "role": "Harvey Dent / Two-Face"
+        },
+        {
+          "name": "Gary Oldman",
+          "role": "Lt. James Gordon"
+        },
+        {
+          "name": "Maggie Gyllenhaal",
+          "role": "Rachel Dawes"
+        }
+      ],
+      "country": "USA / UK",
+      "language": "English",
+      "runtime": 152,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Crime",
+        "Drama",
+        "Action"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "DC",
+      "synopsis": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman, James Gordon, and Harvey Dent must confront how far justice can bend before becoming what it fights.",
+      "trivia": "Heath Ledger directed the Joker’s handheld ransom videos himself under Christopher Nolan’s supervision.",
+      "boxOffice": "$1.006B Worldwide",
+      "posterUrl": "/src/assets/images/poster_gotham_knight_2008_1796484933418.jpg",
+      "accentPalette": "#1E293B",
+      "dailyRank": 1,
+      "dailyRankDelta": 2,
+      "dailyBuzzNote": "Surged to #1 following new Watch Room debates over the ferry dilemma.",
+      "tierVotes": {
+        "S": 64,
+        "A": 18,
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 9,
+      "source": "curated",
+      "createdAt": "2025-01-12T10:00:00Z"
+    },
+    {
+      "id": "mov-dune-two",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "decade": "2020s",
+      "director": "Denis Villeneuve",
+      "writers": [
+        "Denis Villeneuve",
+        "Jon Spaihts"
+      ],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": "Paul Atreides",
+          "celebrityId": "celeb-chalamet"
+        },
+        {
+          "name": "Zendaya",
+          "role": "Chani",
+          "celebrityId": "celeb-zendaya"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Lady Jessica"
+        },
+        {
+          "name": "Javier Bardem",
+          "role": "Stilgar"
+        },
+        {
+          "name": "Austin Butler",
+          "role": "Feyd-Rautha Harkonnen"
+        }
+      ],
+      "country": "USA / Canada",
+      "language": "English",
+      "runtime": 166,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family, facing a tragic choice between love and the fate of the known universe.",
+      "trivia": "The infrared black-and-white Giedi Prime arena sequence was shot under an actual black-sun infrared camera rig.",
+      "boxOffice": "$714M Worldwide",
+      "posterUrl": "/src/assets/images/poster_desert_epic_2024_1796484934618.jpg",
+      "accentPalette": "#92400E",
+      "dailyRank": 2,
+      "dailyRankDelta": -1,
+      "dailyBuzzNote": "Holding strong in Top 2 after 18 new cinematography breakdowns.",
+      "tierVotes": {
+        "S": 49,
+        "A": 26,
+        "B": 5,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.6,
+      "source": "curated",
+      "createdAt": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "mov-spider-verse",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "decade": "2010s",
+      "director": "Bob Persichetti, Peter Ramsey & Rodney Rothman",
+      "writers": [
+        "Phil Lord",
+        "Rodney Rothman"
+      ],
+      "cast": [
+        {
+          "name": "Shameik Moore",
+          "role": "Miles Morales (voice)"
+        },
+        {
+          "name": "Jake Johnson",
+          "role": "Peter B. Parker (voice)"
+        },
+        {
+          "name": "Hailee Steinfeld",
+          "role": "Gwen Stacy (voice)",
+          "celebrityId": "celeb-steinfeld"
+        },
+        {
+          "name": "Mahershala Ali",
+          "role": "Uncle Aaron (voice)"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 117,
+      "mpaaRating": "PG",
+      "genres": [
+        "Superhero",
+        "Animation",
+        "Action"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "Animated & Indie",
+      "synopsis": "Brooklyn teen Miles Morales is bitten by a radioactive spider and discovers a boundless multiverse where infinite versions of Spider-People must team up to stop Kingpin’s collider.",
+      "trivia": "Miles’s early animations run on twos (12 fps) until he masters his powers and swings at full 24 fps alongside Peter Parker.",
+      "boxOffice": "$384M Worldwide",
+      "posterUrl": "/src/assets/images/poster_spider_comic_2018_1796484936489.jpg",
+      "accentPalette": "#C81E2B",
+      "dailyRank": 3,
+      "dailyRankDelta": 3,
+      "dailyBuzzNote": "Climbed +3 spots in today’s update; S-tier animation favorite.",
+      "tierVotes": {
+        "S": 55,
+        "A": 19,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.4,
+      "source": "curated",
+      "createdAt": "2025-01-19T10:00:00Z"
+    },
+    {
+      "id": "mov-shawshank",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "decade": "1990s",
+      "director": "Frank Darabont",
+      "writers": [
+        "Frank Darabont",
+        "Stephen King"
+      ],
+      "cast": [
+        {
+          "name": "Tim Robbins",
+          "role": "Andy Dufresne"
+        },
+        {
+          "name": "Morgan Freeman",
+          "role": "Ellis Boyd \"Red\" Redding",
+          "celebrityId": "celeb-freeman"
+        },
+        {
+          "name": "Bob Gunton",
+          "role": "Warden Samuel Norton"
+        },
+        {
+          "name": "William Sadler",
+          "role": "Heywood"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 142,
+      "mpaaRating": "R",
+      "genres": [
+        "Drama",
+        "Classic"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Over the course of two decades inside Shawshank State Penitentiary, quiet banker Andy Dufresne forms an enduring bond with Red and refuses to surrender hope.",
+      "trivia": "Morgan Freeman broke his arm prior to filming his catch scene, yet insisted on completing the take seamlessly.",
+      "boxOffice": "$73M Theatrical + Perennial #1 Home Classic",
+      "posterUrl": "/src/assets/images/poster_prison_hope_1994_1796484932841.jpg",
+      "accentPalette": "#1E3A5F",
+      "dailyRank": 4,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Unbroken top-5 staple across 4 decades of viewer ratings.",
+      "tierVotes": {
+        "S": 61,
+        "A": 14,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 9.3,
+      "source": "curated",
+      "createdAt": "2025-01-08T10:00:00Z"
+    },
+    {
+      "id": "mov-parasite",
+      "title": "Parasite",
+      "year": 2019,
+      "decade": "2010s",
+      "director": "Bong Joon-ho",
+      "writers": [
+        "Bong Joon-ho",
+        "Han Jin-won"
+      ],
+      "cast": [
+        {
+          "name": "Song Kang-ho",
+          "role": "Kim Ki-taek"
+        },
+        {
+          "name": "Lee Sun-kyun",
+          "role": "Park Dong-ik"
+        },
+        {
+          "name": "Cho Yeo-jeong",
+          "role": "Choi Yeon-gyo"
+        },
+        {
+          "name": "Park So-dam",
+          "role": "Kim Ki-jung"
+        }
+      ],
+      "country": "South Korea",
+      "language": "Korean",
+      "runtime": 132,
+      "mpaaRating": "R",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Dark Comedy"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the resourceful, destitute Kim clan.",
+      "trivia": "The entire Park mansion and street neighborhood were custom-built on an outdoor set designed specifically around Bong’s camera angles.",
+      "boxOffice": "$262M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#14532D",
+      "dailyRank": 5,
+      "dailyRankDelta": 1,
+      "dailyBuzzNote": "Watch Room flooded with architectural staircase symbolism threads.",
+      "tierVotes": {
+        "S": 52,
+        "A": 20,
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.5,
+      "source": "curated",
+      "createdAt": "2025-01-22T10:00:00Z"
+    },
+    {
+      "id": "mov-blade-runner",
+      "title": "Blade Runner",
+      "year": 1982,
+      "decade": "1980s",
+      "director": "Ridley Scott",
+      "writers": [
+        "Hampton Fancher",
+        "David Peoples"
+      ],
+      "cast": [
+        {
+          "name": "Harrison Ford",
+          "role": "Rick Deckard",
+          "celebrityId": "celeb-ford"
+        },
+        {
+          "name": "Rutger Hauer",
+          "role": "Roy Batty"
+        },
+        {
+          "name": "Sean Young",
+          "role": "Rachael"
+        },
+        {
+          "name": "Edward James Olmos",
+          "role": "Gaff"
+        }
+      ],
+      "country": "USA / UK",
+      "language": "English",
+      "runtime": 117,
+      "mpaaRating": "R",
+      "genres": [
+        "Sci-Fi",
+        "Neo-Noir",
+        "Mystery"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "In a rain-drenched 2019 Los Angeles, weary blade runner Rick Deckard is pulled out of retirement to hunt down four bio-engineered replicants seeking more life.",
+      "trivia": "Rutger Hauer rewrote the iconic \"Tears in rain\" monologue the night before filming to distill it into poetic brevity.",
+      "boxOffice": "$41M Worldwide",
+      "posterUrl": "/src/assets/images/poster_cyber_noir_1982_1796484933968.jpg",
+      "accentPalette": "#7C2D12",
+      "dailyRank": 6,
+      "dailyRankDelta": -1,
+      "dailyBuzzNote": "1980s cult centerpiece with 94% Final Cut recommendation rate.",
+      "tierVotes": {
+        "S": 38,
+        "A": 29,
+        "B": 8,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.1,
+      "source": "curated",
+      "createdAt": "2025-01-05T10:00:00Z"
+    },
+    {
+      "id": "mov-iron-man",
+      "title": "Iron Man",
+      "year": 2008,
+      "decade": "2000s",
+      "director": "Jon Favreau",
+      "writers": [
+        "Mark Fergus",
+        "Hawk Ostby",
+        "Art Marcum",
+        "Matt Holloway"
+      ],
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Tony Stark / Iron Man",
+          "celebrityId": "celeb-rdj"
+        },
+        {
+          "name": "Gwyneth Paltrow",
+          "role": "Pepper Potts"
+        },
+        {
+          "name": "Jeff Bridges",
+          "role": "Obadiah Stane"
+        },
+        {
+          "name": "Terrence Howard",
+          "role": "James Rhodes"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 126,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Action",
+        "Sci-Fi"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "MCU",
+      "synopsis": "After surviving capture in a remote cave, billionaire weapons engineer Tony Stark builds an armored suit of ingenuity and vows to dismantle his own dangerous legacy.",
+      "trivia": "Tony Stark’s final press-conference line \"I am Iron Man\" was famously improvised by Robert Downey Jr. on set.",
+      "boxOffice": "$585M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#991B1B",
+      "dailyRank": 7,
+      "dailyRankDelta": 2,
+      "dailyBuzzNote": "Top-voted MCU origin rewatch of the week.",
+      "tierVotes": {
+        "S": 28,
+        "A": 39,
+        "B": 11,
+        "C": 2,
+        "D": 0
+      },
+      "imdbBaselineScore": 7.9,
+      "source": "curated",
+      "createdAt": "2025-01-16T10:00:00Z"
+    },
+    {
+      "id": "mov-the-batman",
+      "title": "The Batman",
+      "year": 2022,
+      "decade": "2020s",
+      "director": "Matt Reeves",
+      "writers": [
+        "Matt Reeves",
+        "Peter Craig"
+      ],
+      "cast": [
+        {
+          "name": "Robert Pattinson",
+          "role": "Bruce Wayne / Batman",
+          "celebrityId": "celeb-pattinson"
+        },
+        {
+          "name": "Zoë Kravitz",
+          "role": "Selina Kyle / Catwoman"
+        },
+        {
+          "name": "Paul Dano",
+          "role": "The Riddler"
+        },
+        {
+          "name": "Jeffrey Wright",
+          "role": "Lt. James Gordon"
+        },
+        {
+          "name": "Colin Farrell",
+          "role": "Oz Cobblepot"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 176,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Crime",
+        "Mystery"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "DC",
+      "synopsis": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while pursuing a sadistic puzzle-maker known as The Riddler.",
+      "trivia": "Cinematographer Greig Fraser paired custom detuned anamorphic lenses with LED volume stages to craft nocturnal amber shadows.",
+      "boxOffice": "$772M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#7F1D1D",
+      "dailyRank": 8,
+      "dailyRankDelta": 1,
+      "dailyBuzzNote": "Fans praise its detective-noir pacing and rain-soaked Batmobile reveal.",
+      "tierVotes": {
+        "S": 22,
+        "A": 35,
+        "B": 14,
+        "C": 3,
+        "D": 0
+      },
+      "imdbBaselineScore": 7.8,
+      "source": "curated",
+      "createdAt": "2025-01-25T10:00:00Z"
+    },
+    {
+      "id": "mov-pulp-fiction",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "decade": "1990s",
+      "director": "Quentin Tarantino",
+      "writers": [
+        "Quentin Tarantino",
+        "Roger Avary"
+      ],
+      "cast": [
+        {
+          "name": "John Travolta",
+          "role": "Vincent Vega"
+        },
+        {
+          "name": "Uma Thurman",
+          "role": "Mia Wallace"
+        },
+        {
+          "name": "Samuel L. Jackson",
+          "role": "Jules Winnfield"
+        },
+        {
+          "name": "Bruce Willis",
+          "role": "Butch Coolidge"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 154,
+      "mpaaRating": "R",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Indie Classic"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "The lives of two Los Angeles mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four jagged tales of violence and unlikely redemption.",
+      "trivia": "The briefcase’s glowing contents are intentionally never identified—serving purely as a classic Hitchcockian MacGuffin.",
+      "boxOffice": "$213M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#854D0E",
+      "dailyRank": 9,
+      "dailyRankDelta": -2,
+      "dailyBuzzNote": "Steady 1990s heavyweight in A-tier debate rankings.",
+      "tierVotes": {
+        "S": 41,
+        "A": 27,
+        "B": 9,
+        "C": 2,
+        "D": 1
+      },
+      "imdbBaselineScore": 8.9,
+      "source": "curated",
+      "createdAt": "2025-01-10T10:00:00Z"
+    },
+    {
+      "id": "mov-back-future",
+      "title": "Back to the Future",
+      "year": 1985,
+      "decade": "1980s",
+      "director": "Robert Zemeckis",
+      "writers": [
+        "Robert Zemeckis",
+        "Bob Gale"
+      ],
+      "cast": [
+        {
+          "name": "Michael J. Fox",
+          "role": "Marty McFly"
+        },
+        {
+          "name": "Christopher Lloyd",
+          "role": "Dr. Emmett Brown"
+        },
+        {
+          "name": "Lea Thompson",
+          "role": "Lorraine Baines"
+        },
+        {
+          "name": "Crispin Glover",
+          "role": "George McFly"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 116,
+      "mpaaRating": "PG",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Marty McFly, a 17-year-old high schooler, is accidentally blasted thirty years back to 1955 in a plutonium-powered DeLorean built by eccentric scientist Doc Brown.",
+      "trivia": "Every single clock in Doc Brown’s opening workshop ticks in sync—foreshadowing the lightning strike on Hill Valley’s clock tower.",
+      "boxOffice": "$388M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#1D4ED8",
+      "dailyRank": 10,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Clocktower finale voted cleanest third-act payoff of the 1980s.",
+      "tierVotes": {
+        "S": 33,
+        "A": 31,
+        "B": 8,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.5,
+      "source": "curated",
+      "createdAt": "2025-01-03T10:00:00Z"
+    },
+    {
+      "id": "mov-gotg3",
+      "title": "Guardians of the Galaxy Vol. 3",
+      "year": 2023,
+      "decade": "2020s",
+      "director": "James Gunn",
+      "writers": [
+        "James Gunn"
+      ],
+      "cast": [
+        {
+          "name": "Chris Pratt",
+          "role": "Peter Quill / Star-Lord"
+        },
+        {
+          "name": "Zoe Saldaña",
+          "role": "Gamora"
+        },
+        {
+          "name": "Bradley Cooper",
+          "role": "Rocket (voice)"
+        },
+        {
+          "name": "Karen Gillan",
+          "role": "Nebula"
+        },
+        {
+          "name": "Dave Bautista",
+          "role": "Drax"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "runtime": 150,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "MCU",
+      "synopsis": "Still reeling from loss, Peter Quill rallies the Guardians for a high-stakes mission to defend the universe and protect Rocket’s fragile past.",
+      "trivia": "Rocket’s emotional origin arc was the first story beat James Gunn mapped out before writing the rest of the trilogy finale.",
+      "boxOffice": "$845M Worldwide",
+      "posterUrl": null,
+      "accentPalette": "#581C87",
+      "dailyRank": 11,
+      "dailyRankDelta": 2,
+      "dailyBuzzNote": "Rising MCU fan favorite breaking into the Daily Top 10 race.",
+      "tierVotes": {
+        "S": 16,
+        "A": 28,
+        "B": 17,
+        "C": 4,
+        "D": 1
+      },
+      "imdbBaselineScore": 7.9,
+      "source": "curated",
+      "createdAt": "2025-01-29T10:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "movieId": "mov-dark-knight",
+      "authorType": "critic",
+      "authorName": "Maya Lin-Vance",
+      "authorHandle": "@mayareels",
+      "score": 9.6,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Electrifying",
+        "Imax Must-See",
+        "Masterpiece"
+      ],
+      "headline": "A mythic crime tragedy disguised inside a superhero blockbuster",
+      "body": "Nolan strips away comic-book weightlessness and treats Gotham as a pressure cooker of civic institutions. Heath Ledger’s chaos isn’t random—it’s a surgical stress test on every character’s moral code.",
+      "hasSpoilers": false,
+      "helpfulCount": 42,
+      "createdAt": "2025-02-10T18:20:00Z"
+    },
+    {
+      "id": "rev-2",
+      "movieId": "mov-dark-knight",
+      "authorType": "community",
+      "authorName": "Julian Vance",
+      "authorHandle": "@julianv",
+      "score": 9.2,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Unforgettable Score",
+        "Rewatchable"
+      ],
+      "headline": "Every interrogation scene still crackles like live wire",
+      "body": "Even 18 years later, the Hong Kong extraction and the GCPD interrogation room carry tension few thrillers touch. Hans Zimmer’s rising single-note buzz feels physically anxious.",
+      "hasSpoilers": false,
+      "helpfulCount": 28,
+      "createdAt": "2025-02-11T12:10:00Z"
+    },
+    {
+      "id": "rev-3",
+      "movieId": "mov-dune-two",
+      "authorType": "critic",
+      "authorName": "Maya Lin-Vance",
+      "authorHandle": "@mayareels",
+      "score": 9.1,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Visual Feast",
+        "Subversive",
+        "Thunderous Sound"
+      ],
+      "headline": "Triumph that turns into a chilling warning right before your eyes",
+      "body": "Villeneuve delivers breathtaking sandworm scale while keeping Chani’s heartbreak dead center. You cheer the tactical victories, then realize with dread what the prophecy actually demands.",
+      "hasSpoilers": false,
+      "helpfulCount": 35,
+      "createdAt": "2025-02-12T15:40:00Z"
+    },
+    {
+      "id": "rev-4",
+      "movieId": "mov-spider-verse",
+      "authorType": "community",
+      "authorName": "Tessa Morales",
+      "authorHandle": "@tessaskets",
+      "score": 9.5,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Heartfelt",
+        "Boundary-Pushing",
+        "S-Tier"
+      ],
+      "headline": "The Leap of Faith sequence is pure animated cinema magic",
+      "body": "The inverted shot of Miles falling upward past glass towers while \"What’s Up Danger\" kicks in makes every single brushstroke earn its keep. Best superhero origin ever animated.",
+      "hasSpoilers": false,
+      "helpfulCount": 39,
+      "createdAt": "2025-02-13T09:15:00Z"
+    },
+    {
+      "id": "rev-5",
+      "movieId": "mov-parasite",
+      "authorType": "critic",
+      "authorName": "Maya Lin-Vance",
+      "authorHandle": "@mayareels",
+      "score": 9.7,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Razor-Sharp",
+        "Unpredictable",
+        "Masterpiece"
+      ],
+      "headline": "Architecture as destiny in Bong Joon-ho’s finest thriller",
+      "body": "Every staircase in Parasite tracks power—ascending into sunlight or descending through floodwater. Not a single wasted shot, and the midpoint door bell rewires the entire film.",
+      "hasSpoilers": false,
+      "helpfulCount": 31,
+      "createdAt": "2025-02-14T20:05:00Z"
+    },
+    {
+      "id": "rev-6",
+      "movieId": "mov-the-batman",
+      "authorType": "community",
+      "authorName": "Devon Brooks",
+      "authorHandle": "@devonnoir",
+      "score": 8.4,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Moody Noir",
+        "Detective Craft"
+      ],
+      "headline": "Finally lets Batman actually investigate a crime scene",
+      "body": "Pattinson says so much with just his eyes beneath the cowl. Though the third-act flood runs slightly long, watching Batman realize vengeance isn’t enough lands cleanly.",
+      "hasSpoilers": true,
+      "helpfulCount": 19,
+      "createdAt": "2025-02-15T21:30:00Z"
+    },
+    {
+      "id": "rev-7",
+      "movieId": "mov-blade-runner",
+      "authorType": "community",
+      "authorName": "Nadia Sterling",
+      "authorHandle": "@nadiasynth",
+      "score": 8.9,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Atmospheric",
+        "Timeless",
+        "Vangelis"
+      ],
+      "headline": "Every cyberpunk film since 1982 lives inside this city’s shadow",
+      "body": "The pacing deliberately lingers so you feel the damp neon weight of 2019 L.A. Watch The Final Cut with good headphones—Vangelis’s synths do half the storytelling.",
+      "hasSpoilers": false,
+      "helpfulCount": 24,
+      "createdAt": "2025-02-16T11:00:00Z"
+    },
+    {
+      "id": "rev-8",
+      "movieId": "mov-iron-man",
+      "authorType": "community",
+      "authorName": "Samir Patel",
+      "authorHandle": "@samirpopcorn",
+      "score": 8.5,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Charismatic",
+        "Rewatchable",
+        "Origin Classic"
+      ],
+      "headline": "Mechanical weight makes the Mark III suit feel genuinely real",
+      "body": "Before nanotech weightlessness took over, hearing those heavy hydraulic clanks when Tony lands on tarmac gave the MCU its beating heart.",
+      "hasSpoilers": false,
+      "helpfulCount": 22,
+      "createdAt": "2025-02-17T14:20:00Z"
+    }
+  ],
+  "reviewReplies": [
+    {
+      "id": "rep-1",
+      "movieId": "mov-dark-knight",
+      "reviewId": "rev-1",
+      "authorName": "Marcus Chen",
+      "text": "Agreed—especially the contrast between Dent’s daylight press conferences and Batman’s nocturnal silence.",
+      "helpfulCount": 9,
+      "createdAt": "2025-02-10T20:15:00Z"
+    },
+    {
+      "id": "rep-2",
+      "movieId": "mov-dark-knight",
+      "reviewId": "rev-1",
+      "authorName": "Elena Rostova",
+      "text": "And Aaron Eckhart deserves way more credit for making Harvey’s fall feel genuinely tragic rather than cartoonish.",
+      "helpfulCount": 14,
+      "createdAt": "2025-02-11T08:40:00Z"
+    },
+    {
+      "id": "rep-3",
+      "movieId": "mov-spider-verse",
+      "reviewId": "rev-4",
+      "authorName": "Leo Park",
+      "text": "Fun detail: Miles’s sneaker laces stay untied until he chooses to leap off that roof!",
+      "helpfulCount": 11,
+      "createdAt": "2025-02-13T11:50:00Z"
+    }
+  ],
+  "watchRoomMessages": [
+    {
+      "id": "wrm-1",
+      "movieId": "mov-dark-knight",
+      "parentId": null,
+      "topic": "Ending Explained",
+      "authorName": "Marcus Chen",
+      "message": "Batman taking the blame for Dent’s crimes only works because Gordon trusts Bruce’s sacrifice—yet it ironically sets up the lie that haunts Gotham.",
+      "upvotes": 27,
+      "createdAt": "2025-02-14T19:00:00Z"
+    },
+    {
+      "id": "wrm-2",
+      "movieId": "mov-dark-knight",
+      "parentId": "wrm-1",
+      "topic": "Ending Explained",
+      "authorName": "Maya Lin-Vance",
+      "message": "Exactly—Joker still loses the battle for Gotham’s soul on the ferries, even if he breaks Harvey individually.",
+      "upvotes": 18,
+      "createdAt": "2025-02-14T19:22:00Z"
+    },
+    {
+      "id": "wrm-3",
+      "movieId": "mov-dark-knight",
+      "parentId": null,
+      "topic": "Favorite Scene",
+      "authorName": "Tessa Morales",
+      "message": "The hospital walk-out when the detonator stalls and Ledger ad-libs hitting the button twice is unbeatable.",
+      "upvotes": 33,
+      "createdAt": "2025-02-15T10:15:00Z"
+    },
+    {
+      "id": "wrm-4",
+      "movieId": "mov-dune-two",
+      "parentId": null,
+      "topic": "Ending Explained",
+      "authorName": "Soren Lindqvist",
+      "message": "Chani walking out to summon her own sandworm after Paul chooses political marriage is the single smartest deviation from the novel.",
+      "upvotes": 29,
+      "createdAt": "2025-02-15T17:10:00Z"
+    },
+    {
+      "id": "wrm-5",
+      "movieId": "mov-dune-two",
+      "parentId": null,
+      "topic": "Favorite Scene",
+      "authorName": "Devon Brooks",
+      "message": "The silent duel on Giedi Prime under the black sun—hearing blades slice air without any background score gave me chills.",
+      "upvotes": 24,
+      "createdAt": "2025-02-16T09:05:00Z"
+    },
+    {
+      "id": "wrm-6",
+      "movieId": "mov-spider-verse",
+      "parentId": null,
+      "topic": "Hot Take",
+      "authorName": "Samir Patel",
+      "message": "Peter B. Parker eating cold pizza in sweatpants while mentoring Miles is the most relatable Spider-Man characterization ever put on screen.",
+      "upvotes": 31,
+      "createdAt": "2025-02-16T14:40:00Z"
+    },
+    {
+      "id": "wrm-7",
+      "movieId": "mov-parasite",
+      "parentId": null,
+      "topic": "Ending Explained",
+      "authorName": "Elena Rostova",
+      "message": "That final fantasy sequence where Ki-woo buys the house actually crushes you—because the math shows it would take 500+ years to afford.",
+      "upvotes": 26,
+      "createdAt": "2025-02-17T18:00:00Z"
+    },
+    {
+      "id": "wrm-8",
+      "movieId": "mov-shawshank",
+      "parentId": null,
+      "topic": "Favorite Scene",
+      "authorName": "Nadia Sterling",
+      "message": "When Andy locks himself in the warden’s office and plays Mozart over the prison yard speakers—every inmate freezes in awe.",
+      "upvotes": 38,
+      "createdAt": "2025-02-18T11:30:00Z"
+    }
+  ]
+}

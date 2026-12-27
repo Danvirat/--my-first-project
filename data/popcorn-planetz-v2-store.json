@@ -1,0 +1,2022 @@
+{
+  "criticProfile": {
+    "displayName": "Maya Lin-Vance",
+    "handle": "@mayareels",
+    "bio": "Multilingual cinema obsessive tracking English, Kannada, Hindi, Tamil, Telugu, and Malayalam theater spectacles, superhero universes, and midnight Watch Rooms.",
+    "favoriteDecade": "2020s"
+  },
+  "dailyUpdate": {
+    "dateKey": "2026-12-05",
+    "dateLabel": "Dec 5, 2026",
+    "editionNumber": 151,
+    "lastUpdatedAt": "2026-12-05T16:04:43.272Z",
+    "headline": "Edition #151: The Dark Knight (English) leads today’s live viewer chart."
+  },
+  "celebrities": [
+    {
+      "id": "celeb-ledger",
+      "name": "Heath Ledger",
+      "primaryRole": "Actor",
+      "language": "English",
+      "wikiTitle": "Heath_Ledger",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fea%2FHeath_Ledger_%25282%2529.jpg%2F960px-Heath_Ledger_%25282%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "The Dark Knight · Brokeback Mountain · 10 Things I Hate About You",
+      "bio": "Australian powerhouse whose fearless, hypnotic turn as The Joker remains the gold standard for superhero antagonism.",
+      "birthYear": 1979,
+      "nationality": "Australian",
+      "awardsSummary": "Academy Award Winner · Golden Globe Winner",
+      "rankDelta": 2,
+      "upvotes": 236,
+      "starRatings": [
+        9.9,
+        9.8,
+        9.7,
+        9.9,
+        9.8,
+        9.8
+      ],
+      "funnyTags": [
+        "Pure Aura",
+        "Scene Stealer",
+        "Rent-Free in My Head"
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "The Joker",
+          "movieId": "mov-dark-knight"
+        },
+        {
+          "title": "Brokeback Mountain",
+          "year": 2005,
+          "role": "Ennis Del Mar"
+        }
+      ]
+    },
+    {
+      "id": "celeb-bale",
+      "name": "Christian Bale",
+      "primaryRole": "Actor",
+      "language": "English",
+      "wikiTitle": "Christian_Bale",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F0a%2FChristian_Bale-7837.jpg%2F960px-Christian_Bale-7837.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "The Dark Knight · American Psycho · The Prestige",
+      "bio": "Method chameleon balancing brooding billionaire poise and gravel-voiced vigilante fury across genres.",
+      "birthYear": 1974,
+      "nationality": "British",
+      "awardsSummary": "Academy Award Winner · 2 Golden Globes",
+      "rankDelta": 1,
+      "upvotes": 178,
+      "starRatings": [
+        9.2,
+        9.4,
+        9,
+        9.1
+      ],
+      "funnyTags": [
+        "Built Different",
+        "Method Madness"
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "Bruce Wayne / Batman",
+          "movieId": "mov-dark-knight"
+        },
+        {
+          "title": "The Prestige",
+          "year": 2006,
+          "role": "Alfred Borden"
+        }
+      ]
+    },
+    {
+      "id": "celeb-rdj",
+      "name": "Robert Downey Jr.",
+      "primaryRole": "Actor",
+      "language": "English",
+      "wikiTitle": "Robert_Downey_Jr.",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa9%2FRobertDowneyJr-byPhilipRomano7_%2528cropped%2529.jpg%2F960px-RobertDowneyJr-byPhilipRomano7_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Iron Man · Oppenheimer · Avengers: Endgame",
+      "bio": "Quick-witted icon who improvised the MCU into existence with sunglasses, charisma, and emotional bite.",
+      "birthYear": 1965,
+      "nationality": "American",
+      "awardsSummary": "Academy Award Winner · 3 Golden Globes",
+      "rankDelta": 1,
+      "upvotes": 198,
+      "starRatings": [
+        9.3,
+        9.5,
+        9.2,
+        9.4
+      ],
+      "funnyTags": [
+        "Billionaire Energy",
+        "Improvisation King"
+      ],
+      "notableCredits": [
+        {
+          "title": "Iron Man",
+          "year": 2008,
+          "role": "Tony Stark / Iron Man",
+          "movieId": "mov-iron-man"
+        },
+        {
+          "title": "Oppenheimer",
+          "year": 2023,
+          "role": "Lewis Strauss"
+        }
+      ]
+    },
+    {
+      "id": "celeb-zendaya",
+      "name": "Zendaya",
+      "primaryRole": "Actress",
+      "language": "English",
+      "wikiTitle": "Zendaya",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5a%2FZendaya-byPhilipRomano.jpg%2F960px-Zendaya-byPhilipRomano.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Dune: Part Two · Challengers · Spider-Man: No Way Home",
+      "bio": "Electric modern star anchoring galactic epics and sharp-tongued dramas with unforgettable screen presence.",
+      "birthYear": 1996,
+      "nationality": "American",
+      "awardsSummary": "2 Primetime Emmys · Golden Globe Winner",
+      "rankDelta": 3,
+      "upvotes": 185,
+      "starRatings": [
+        9.1,
+        9,
+        9.3,
+        8.9
+      ],
+      "funnyTags": [
+        "Side-Eye Queen",
+        "Main Character Energy"
+      ],
+      "notableCredits": [
+        {
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "role": "Chani",
+          "movieId": "mov-dune-two"
+        },
+        {
+          "title": "Challengers",
+          "year": 2024,
+          "role": "Tashi Duncan"
+        }
+      ]
+    },
+    {
+      "id": "celeb-scarlett",
+      "name": "Scarlett Johansson",
+      "primaryRole": "Actress",
+      "language": "English",
+      "wikiTitle": "Scarlett_Johansson",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fad%2FScarlett_Johansson-8588.jpg%2F960px-Scarlett_Johansson-8588.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Black Widow · Marriage Story · Lost in Translation",
+      "bio": "Versatile blockbuster and indie powerhouse whose Black Widow anchored a decade of superhero storytelling.",
+      "birthYear": 1984,
+      "nationality": "American",
+      "awardsSummary": "2 Oscar Nominations · BAFTA Winner",
+      "rankDelta": 0,
+      "upvotes": 162,
+      "starRatings": [
+        9,
+        8.8,
+        9.2,
+        8.9
+      ],
+      "funnyTags": [
+        "Action Royalty",
+        "Zero Wasted Takes"
+      ],
+      "notableCredits": [
+        {
+          "title": "The Avengers",
+          "year": 2012,
+          "role": "Natasha Romanoff"
+        },
+        {
+          "title": "Marriage Story",
+          "year": 2019,
+          "role": "Nicole Barber"
+        }
+      ]
+    },
+    {
+      "id": "celeb-nolan",
+      "name": "Christopher Nolan",
+      "primaryRole": "Director",
+      "language": "English",
+      "wikiTitle": "Christopher_Nolan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F72%2FChristopher_Nolan_August_2026.jpg%2F960px-Christopher_Nolan_August_2026.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "The Dark Knight · Inception · Oppenheimer",
+      "bio": "IMAX architect obsessed with practical explosions, ticking clocks, and turning genres upside down.",
+      "birthYear": 1970,
+      "nationality": "British-American",
+      "awardsSummary": "2 Academy Awards · 8 Oscar Nominations",
+      "rankDelta": 1,
+      "upvotes": 192,
+      "starRatings": [
+        9.6,
+        9.5,
+        9.7,
+        9.4
+      ],
+      "funnyTags": [
+        "Hates CGI Chairs",
+        "IMAX Wizard"
+      ],
+      "notableCredits": [
+        {
+          "title": "The Dark Knight",
+          "year": 2008,
+          "role": "Director & Co-Writer",
+          "movieId": "mov-dark-knight"
+        }
+      ]
+    },
+    {
+      "id": "celeb-yash",
+      "name": "Yash",
+      "primaryRole": "Actor",
+      "language": "Kannada",
+      "wikiTitle": "Yash_(actor)",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffa%2FYash_promoting_KGF_2_%25282nd_cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "K.G.F: Chapter 2 · K.G.F: Chapter 1 · Googly",
+      "bio": "Kannada cinema’s Rocky Bhai—whose thunderous swagger and screen-commanding dialogue transformed pan-Indian mass cinema.",
+      "birthYear": 1986,
+      "nationality": "Indian",
+      "awardsSummary": "3 Filmfare Awards South · SIIMA Winner",
+      "rankDelta": 4,
+      "upvotes": 226,
+      "starRatings": [
+        9.6,
+        9.4,
+        9.5,
+        9.7
+      ],
+      "funnyTags": [
+        "Violence Likes Him",
+        "Monster Swag",
+        "Whistle Magnet"
+      ],
+      "notableCredits": [
+        {
+          "title": "K.G.F: Chapter 2",
+          "year": 2022,
+          "role": "Rocky",
+          "movieId": "mov-kgf2"
+        }
+      ]
+    },
+    {
+      "id": "celeb-rishab",
+      "name": "Rishab Shetty",
+      "primaryRole": "Actor",
+      "language": "Kannada",
+      "wikiTitle": "Rishab_Shetty",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F7e%2FRishab_Shetty.jpg%2F960px-Rishab_Shetty.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Kantara · Garuda Gamana Vrishabha Vahana · Kirik Party",
+      "bio": "National Award-winning Kannada actor-director whose primal, spine-tingling climax in Kantara stunned audiences worldwide.",
+      "birthYear": 1983,
+      "nationality": "Indian",
+      "awardsSummary": "National Film Award Winner (Best Actor)",
+      "rankDelta": 3,
+      "upvotes": 205,
+      "starRatings": [
+        9.5,
+        9.6,
+        9.4,
+        9.7
+      ],
+      "funnyTags": [
+        "Goosebumps Climax",
+        "Folklore Genius"
+      ],
+      "notableCredits": [
+        {
+          "title": "Kantara",
+          "year": 2022,
+          "role": "Shiva & Kaadubettu Shiva (Actor/Director)",
+          "movieId": "mov-kantara"
+        }
+      ]
+    },
+    {
+      "id": "celeb-rashmika",
+      "name": "Rashmika Mandanna",
+      "primaryRole": "Actress",
+      "language": "Kannada",
+      "wikiTitle": "Rashmika_Mandanna",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4b%2FRashmika-Mandanna_at_the_music_launch_of_Chhaava_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "Kirik Party · Pushpa · Animal",
+      "bio": "From Kannada breakout sweetheart to pan-Indian blockbuster star across Kannada, Telugu, and Hindi hits.",
+      "birthYear": 1996,
+      "nationality": "Indian",
+      "awardsSummary": "4 SIIMA Awards · Filmfare Award South",
+      "rankDelta": 2,
+      "upvotes": 171,
+      "starRatings": [
+        8.7,
+        8.9,
+        8.5,
+        8.8
+      ],
+      "funnyTags": [
+        "Charm Overload",
+        "Pan-India Star"
+      ],
+      "notableCredits": [
+        {
+          "title": "Kirik Party",
+          "year": 2016,
+          "role": "Saanvi Joseph"
+        },
+        {
+          "title": "Pushpa: The Rise",
+          "year": 2021,
+          "role": "Srivalli"
+        }
+      ]
+    },
+    {
+      "id": "celeb-srk",
+      "name": "Shah Rukh Khan",
+      "primaryRole": "Actor",
+      "language": "Hindi",
+      "wikiTitle": "Shah_Rukh_Khan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6e%2FShah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "Jawan · Dilwale Dulhania Le Jayenge · Chak De! India",
+      "bio": "King Khan of Bollywood—blending effortless romance, sharp comic timing, and stadium-shaking action swagger.",
+      "birthYear": 1965,
+      "nationality": "Indian",
+      "awardsSummary": "14 Filmfare Awards · Padma Shri",
+      "rankDelta": 2,
+      "upvotes": 241,
+      "starRatings": [
+        9.5,
+        9.7,
+        9.4,
+        9.6
+      ],
+      "funnyTags": [
+        "Open Arms Legend",
+        "Dimple Monopoly",
+        "Pure Aura"
+      ],
+      "notableCredits": [
+        {
+          "title": "Jawan",
+          "year": 2023,
+          "role": "Vikram Rathore / Azad",
+          "movieId": "mov-jawan"
+        },
+        {
+          "title": "Chak De! India",
+          "year": 2007,
+          "role": "Coach Kabir Khan"
+        }
+      ]
+    },
+    {
+      "id": "celeb-deepika",
+      "name": "Deepika Padukone",
+      "primaryRole": "Actress",
+      "language": "Hindi",
+      "wikiTitle": "Deepika_Padukone",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd3%2FDeepika_Padukone_2025_%25281%2529.png%2F960px-Deepika_Padukone_2025_%25281%2529.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Piku · Kalki 2898 AD · Jawan · Bajirao Mastani",
+      "bio": "Towering Indian screen presence effortlessly shifting from tender comedy in Piku to action spectacle in Kalki and Jawan.",
+      "birthYear": 1986,
+      "nationality": "Indian",
+      "awardsSummary": "3 Filmfare Awards · Time100 Impact Award",
+      "rankDelta": 1,
+      "upvotes": 196,
+      "starRatings": [
+        9.2,
+        9,
+        9.3,
+        9.1
+      ],
+      "funnyTags": [
+        "Grace & Grit",
+        "Eye-Contact Assassin"
+      ],
+      "notableCredits": [
+        {
+          "title": "Kalki 2898 AD",
+          "year": 2024,
+          "role": "SUM-80 / Sumathi",
+          "movieId": "mov-kalki"
+        },
+        {
+          "title": "Jawan",
+          "year": 2023,
+          "role": "Aishwarya Rathore",
+          "movieId": "mov-jawan"
+        }
+      ]
+    },
+    {
+      "id": "celeb-aamir",
+      "name": "Aamir Khan",
+      "primaryRole": "Actor",
+      "language": "Hindi",
+      "wikiTitle": "Aamir_Khan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F65%2FAamir_Khan_at_the_success_bash_of_Secret_Superstar.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "3 Idiots · Dangal · Lagaan",
+      "bio": "Bollywood’s perfectionist storyteller whose heartfelt humor and emotional payoffs in 3 Idiots defined a generation.",
+      "birthYear": 1965,
+      "nationality": "Indian",
+      "awardsSummary": "9 Filmfare Awards · Padma Bhushan",
+      "rankDelta": 0,
+      "upvotes": 189,
+      "starRatings": [
+        9.4,
+        9.2,
+        9.5,
+        9.3
+      ],
+      "funnyTags": [
+        "All Is Well CEO",
+        "Cry + Laugh Combo"
+      ],
+      "notableCredits": [
+        {
+          "title": "3 Idiots",
+          "year": 2009,
+          "role": "Rancho / Phunsukh Wangdu",
+          "movieId": "mov-3-idiots"
+        }
+      ]
+    },
+    {
+      "id": "celeb-alia",
+      "name": "Alia Bhatt",
+      "primaryRole": "Actress",
+      "language": "Hindi",
+      "wikiTitle": "Alia_Bhatt",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe8%2FAlia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%2528cropped%2529_%2528cropped%2529.jpg%2F960px-Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%2528cropped%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "RRR · Gangubai Kathiawadi · Raazi",
+      "bio": "Fearless, emotionally razor-sharp performer earning National Awards and international acclaim across languages.",
+      "birthYear": 1993,
+      "nationality": "British-Indian",
+      "awardsSummary": "National Film Award · 6 Filmfare Awards",
+      "rankDelta": 2,
+      "upvotes": 174,
+      "starRatings": [
+        9,
+        8.9,
+        9.2,
+        9.1
+      ],
+      "funnyTags": [
+        "Zero Bad Performances",
+        "Powerhouse"
+      ],
+      "notableCredits": [
+        {
+          "title": "RRR",
+          "year": 2022,
+          "role": "Sita",
+          "movieId": "mov-rrr"
+        }
+      ]
+    },
+    {
+      "id": "celeb-kamal",
+      "name": "Kamal Haasan",
+      "primaryRole": "Actor",
+      "language": "Tamil",
+      "wikiTitle": "Kamal_Haasan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa3%2FKamal_Haasan_at_2023_San_Diego_Comic-Con_International_by_Gage_Skidmore%252C_005_%2528cropped%2529.jpg%2F960px-Kamal_Haasan_at_2023_San_Diego_Comic-Con_International_by_Gage_Skidmore%252C_005_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Vikram · Nayakan · Hey Ram · Kalki 2898 AD",
+      "bio": "Ulaganayagan—legendary actor-auteur with unmatched range from prosthetic transformations to gritty action mastery in Vikram.",
+      "birthYear": 1954,
+      "nationality": "Indian",
+      "awardsSummary": "4 National Film Awards · Padma Bhushan",
+      "rankDelta": 2,
+      "upvotes": 215,
+      "starRatings": [
+        9.7,
+        9.5,
+        9.6,
+        9.8
+      ],
+      "funnyTags": [
+        "Once Upon a Time Legend",
+        "Acting University"
+      ],
+      "notableCredits": [
+        {
+          "title": "Vikram",
+          "year": 2022,
+          "role": "Agent Vikram",
+          "movieId": "mov-vikram"
+        },
+        {
+          "title": "Kalki 2898 AD",
+          "year": 2024,
+          "role": "Supreme Yaskin",
+          "movieId": "mov-kalki"
+        }
+      ]
+    },
+    {
+      "id": "celeb-vijay",
+      "name": "Vijay",
+      "primaryRole": "Actor",
+      "language": "Tamil",
+      "wikiTitle": "Vijay_(actor)",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd8%2FJosephVijay.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "Leo · Master · Kaththi",
+      "bio": "Thalapathy Vijay—electrifying Tamil cinema icon blending razor-sharp dance, comic punch, and explosive theater-shaking action.",
+      "birthYear": 1974,
+      "nationality": "Indian",
+      "awardsSummary": "3 Tamil Nadu State Film Awards · 8 Vijay Awards",
+      "rankDelta": 3,
+      "upvotes": 219,
+      "starRatings": [
+        9.1,
+        9.3,
+        9,
+        9.4
+      ],
+      "funnyTags": [
+        "Box Office Tsunami",
+        "Interval Block King"
+      ],
+      "notableCredits": [
+        {
+          "title": "Leo",
+          "year": 2023,
+          "role": "Parthiban / Leo Das",
+          "movieId": "mov-leo"
+        }
+      ]
+    },
+    {
+      "id": "celeb-trisha",
+      "name": "Trisha Krishnan",
+      "primaryRole": "Actress",
+      "language": "Tamil",
+      "wikiTitle": "Trisha_Krishnan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3a%2FTrisha_Krishnan_at_PS1_pre_release_event_%25283%2529_%2528cropped%2529.jpg%2F960px-Trisha_Krishnan_at_PS1_pre_release_event_%25283%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Leo · Ponniyin Selvan · 96",
+      "bio": "Beloved South Indian star spanning twenty years of iconic romances, royal epics, and high-voltage thrillers.",
+      "birthYear": 1983,
+      "nationality": "Indian",
+      "awardsSummary": "5 Filmfare Awards South · SIIMA Winner",
+      "rankDelta": 1,
+      "upvotes": 168,
+      "starRatings": [
+        9,
+        8.9,
+        9.1,
+        8.8
+      ],
+      "funnyTags": [
+        "Evergreen Icon",
+        "Graceful Fire"
+      ],
+      "notableCredits": [
+        {
+          "title": "Leo",
+          "year": 2023,
+          "role": "Sathya",
+          "movieId": "mov-leo"
+        }
+      ]
+    },
+    {
+      "id": "celeb-prabhas",
+      "name": "Prabhas",
+      "primaryRole": "Actor",
+      "language": "Telugu",
+      "wikiTitle": "Prabhas",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FPrabhas_at_Saaho_Pre_release_event_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "Baahubali 2 · Kalki 2898 AD · Salaar",
+      "bio": "Telugu cinema’s towering mythic hero who carried Baahubali and Kalki 2898 AD into global box-office history.",
+      "birthYear": 1979,
+      "nationality": "Indian",
+      "awardsSummary": "Nandi Award · SIIMA Award",
+      "rankDelta": 2,
+      "upvotes": 210,
+      "starRatings": [
+        9.2,
+        9,
+        9.3,
+        9.1
+      ],
+      "funnyTags": [
+        "Darling Energy",
+        "Mythic Scale"
+      ],
+      "notableCredits": [
+        {
+          "title": "Baahubali 2: The Conclusion",
+          "year": 2017,
+          "role": "Amarendra & Mahendra Baahubali",
+          "movieId": "mov-baahubali2"
+        },
+        {
+          "title": "Kalki 2898 AD",
+          "year": 2024,
+          "role": "Bhairava / Karna",
+          "movieId": "mov-kalki"
+        }
+      ]
+    },
+    {
+      "id": "celeb-ramcharan",
+      "name": "Ram Charan",
+      "primaryRole": "Actor",
+      "language": "Telugu",
+      "wikiTitle": "Ram_Charan",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd3%2FRam_Charan_at_Game_Changer_trailer_launch.jpg%2F960px-Ram_Charan_at_Game_Changer_trailer_launch.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "RRR · Rangasthalam · Magadheera",
+      "bio": "Global sensation whose intense disciplined turn and Naatu Naatu footwork in RRR lit up international stages.",
+      "birthYear": 1985,
+      "nationality": "Indian",
+      "awardsSummary": "3 Filmfare Awards South · Critics Choice Super Nominee",
+      "rankDelta": 1,
+      "upvotes": 195,
+      "starRatings": [
+        9.3,
+        9.1,
+        9.4,
+        9.2
+      ],
+      "funnyTags": [
+        "Fire Avatar",
+        "Naatu Naatu MVP"
+      ],
+      "notableCredits": [
+        {
+          "title": "RRR",
+          "year": 2022,
+          "role": "Alluri Sitarama Raju",
+          "movieId": "mov-rrr"
+        }
+      ]
+    },
+    {
+      "id": "celeb-samantha",
+      "name": "Samantha Ruth Prabhu",
+      "primaryRole": "Actress",
+      "language": "Telugu",
+      "wikiTitle": "Samantha_Ruth_Prabhu",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FSamantha_at_Kushi_Musical_concert_%25282%2529_%2528cropped%2529.jpg%2F960px-Samantha_at_Kushi_Musical_concert_%25282%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Eega · Rangasthalam · The Family Man",
+      "bio": "Charismatic Telugu and Tamil star renowned for fearless role choices, razor-sharp action, and radiant comedy.",
+      "birthYear": 1987,
+      "nationality": "Indian",
+      "awardsSummary": "4 Filmfare Awards South · 2 Nandi Awards",
+      "rankDelta": 1,
+      "upvotes": 176,
+      "starRatings": [
+        9.1,
+        8.9,
+        9,
+        9.2
+      ],
+      "funnyTags": [
+        "Scene Stealer",
+        "Fearless Energy"
+      ],
+      "notableCredits": [
+        {
+          "title": "Eega",
+          "year": 2012,
+          "role": "Bindu"
+        }
+      ]
+    },
+    {
+      "id": "celeb-fahadh",
+      "name": "Fahadh Faasil",
+      "primaryRole": "Actor",
+      "language": "Malayalam",
+      "wikiTitle": "Fahadh_Faasil",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fba%2FFahadh_Faasil_2019.jpg%2F960px-Fahadh_Faasil_2019.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Aavesham · Vikram · Kumbalangi Nights · Pushpa",
+      "bio": "Malayalam cinema’s hypnotic virtuoso who acts with a single twitch of his eyes—equally iconic in indie dramas and mass villains.",
+      "birthYear": 1982,
+      "nationality": "Indian",
+      "awardsSummary": "National Film Award · 4 Kerala State Awards",
+      "rankDelta": 4,
+      "upvotes": 229,
+      "starRatings": [
+        9.7,
+        9.6,
+        9.8,
+        9.5
+      ],
+      "funnyTags": [
+        "Acts With His Eyes",
+        "Eda Mone Legend",
+        "No Bad Roles"
+      ],
+      "notableCredits": [
+        {
+          "title": "Vikram",
+          "year": 2022,
+          "role": "Agent Amar",
+          "movieId": "mov-vikram"
+        },
+        {
+          "title": "Kumbalangi Nights",
+          "year": 2019,
+          "role": "Shammi"
+        }
+      ]
+    },
+    {
+      "id": "celeb-mohanlal",
+      "name": "Mohanlal",
+      "primaryRole": "Actor",
+      "language": "Malayalam",
+      "wikiTitle": "Mohanlal",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F0f%2FKerala_School_Kalolsavam_2026_day_5_Mohanlal_%2528277%2529_%2528cropped%2529.jpg%2F960px-Kerala_School_Kalolsavam_2026_day_5_Mohanlal_%2528277%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "knownFor": "Drishyam · Lucifer · Kireedam",
+      "bio": "The Complete Actor—five-time National Award winner whose subtle, lived-in genius anchors Drishyam and decades of Malayalam classics.",
+      "birthYear": 1960,
+      "nationality": "Indian",
+      "awardsSummary": "5 National Film Awards · Padma Bhushan",
+      "rankDelta": 1,
+      "upvotes": 208,
+      "starRatings": [
+        9.6,
+        9.5,
+        9.7,
+        9.4
+      ],
+      "funnyTags": [
+        "Effortless Genius",
+        "Georgekutty Masterclass"
+      ],
+      "notableCredits": [
+        {
+          "title": "Drishyam",
+          "year": 2013,
+          "role": "Georgekutty",
+          "movieId": "mov-drishyam"
+        }
+      ]
+    },
+    {
+      "id": "celeb-saipallavi",
+      "name": "Sai Pallavi",
+      "primaryRole": "Actress",
+      "language": "Malayalam",
+      "wikiTitle": "Sai_Pallavi",
+      "portraitUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F27%2FSai_Pallavi_at_Ramayana_special_event_in_Sept2026_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "knownFor": "Premam · Gargi · Amaran · Fidaa",
+      "bio": "Naturalistic powerhouse celebrated across Malayalam, Tamil, and Telugu cinema for deeply human warmth and electric dance.",
+      "birthYear": 1992,
+      "nationality": "Indian",
+      "awardsSummary": "6 Filmfare Awards South · Tamil Nadu State Award",
+      "rankDelta": 2,
+      "upvotes": 191,
+      "starRatings": [
+        9.4,
+        9.3,
+        9.5,
+        9.2
+      ],
+      "funnyTags": [
+        "Malar Miss Forever",
+        "Zero Filter Authenticity"
+      ],
+      "notableCredits": [
+        {
+          "title": "Premam",
+          "year": 2015,
+          "role": "Malar"
+        }
+      ]
+    }
+  ],
+  "movies": [
+    {
+      "id": "mov-dark-knight",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "decade": "2000s",
+      "director": "Christopher Nolan",
+      "writers": [
+        "Jonathan Nolan",
+        "Christopher Nolan"
+      ],
+      "cast": [
+        {
+          "name": "Christian Bale",
+          "role": "Bruce Wayne / Batman",
+          "celebrityId": "celeb-bale"
+        },
+        {
+          "name": "Heath Ledger",
+          "role": "The Joker",
+          "celebrityId": "celeb-ledger"
+        },
+        {
+          "name": "Aaron Eckhart",
+          "role": "Harvey Dent / Two-Face"
+        },
+        {
+          "name": "Gary Oldman",
+          "role": "Lt. James Gordon"
+        }
+      ],
+      "country": "USA / UK",
+      "language": "English",
+      "wikiTitle": "The_Dark_Knight",
+      "runtime": 152,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Crime",
+        "Drama"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "DC",
+      "synopsis": "When the menace known as the Joker wreaks havoc on Gotham, Batman, Gordon, and Harvey Dent confront how far justice can bend before breaking.",
+      "trivia": "Heath Ledger directed the Joker’s handheld ransom videos himself on set.",
+      "boxOffice": "$1.006B Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F1%2F1c%2FThe_Dark_Knight_%25282008_film%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#1E293B",
+      "dailyRank": 1,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Leading today’s chart at 9.3/10 — Extra Butter Certified.",
+      "tierVotes": {
+        "S": 72,
+        "A": 16,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 9.2,
+      "source": "curated",
+      "createdAt": "2025-01-12T10:00:00Z"
+    },
+    {
+      "id": "mov-rrr",
+      "title": "RRR",
+      "year": 2022,
+      "decade": "2020s",
+      "director": "S. S. Rajamouli",
+      "writers": [
+        "V. Vijayendra Prasad",
+        "S. S. Rajamouli"
+      ],
+      "cast": [
+        {
+          "name": "N. T. Rama Rao Jr.",
+          "role": "Komaram Bheem"
+        },
+        {
+          "name": "Ram Charan",
+          "role": "Alluri Sitarama Raju",
+          "celebrityId": "celeb-ramcharan"
+        },
+        {
+          "name": "Alia Bhatt",
+          "role": "Sita",
+          "celebrityId": "celeb-alia"
+        },
+        {
+          "name": "Ajay Devgn",
+          "role": "Venkata Rama Raju"
+        }
+      ],
+      "country": "India",
+      "language": "Telugu",
+      "wikiTitle": "RRR_(film)",
+      "runtime": 187,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Action",
+        "Epic",
+        "Musical"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "A fearless revolutionary and an officer in the British force forge an explosive brotherhood in 1920s India before colliding over loyalty and freedom.",
+      "trivia": "Won the Academy Award for Best Original Song (\"Naatu Naatu\")—the first Indian feature film song to win.",
+      "boxOffice": "₹1,387 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fd7%2FRRR_Poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#991B1B",
+      "dailyRank": 2,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 100% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 64,
+        "A": 21,
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.9,
+      "source": "curated",
+      "createdAt": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "mov-kantara",
+      "title": "Kantara",
+      "year": 2022,
+      "decade": "2020s",
+      "director": "Rishab Shetty",
+      "writers": [
+        "Rishab Shetty"
+      ],
+      "cast": [
+        {
+          "name": "Rishab Shetty",
+          "role": "Shiva / Kaadubettu Shiva",
+          "celebrityId": "celeb-rishab"
+        },
+        {
+          "name": "Sapthami Gowda",
+          "role": "Leela"
+        },
+        {
+          "name": "Kishore",
+          "role": "Muralidhar"
+        },
+        {
+          "name": "Achyuth Kumar",
+          "role": "Devendra Suttooru"
+        }
+      ],
+      "country": "India",
+      "language": "Kannada",
+      "wikiTitle": "Kantara_(2022_film)",
+      "runtime": 148,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Folklore",
+        "Action",
+        "Thriller"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "In coastal Karnataka, a rebellious Kambala champion clashes with a forest officer and greedy landlords until ancestral spirit Bhoota Kola awakens.",
+      "trivia": "Rishab Shetty performed the final 20-minute trance climax barefoot on real embers after fasting.",
+      "boxOffice": "₹400+ Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F8%2F84%2FKantara_poster.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#7C2D12",
+      "dailyRank": 4,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 100% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 61,
+        "A": 18,
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.8,
+      "source": "curated",
+      "createdAt": "2025-02-02T10:00:00Z"
+    },
+    {
+      "id": "mov-vikram",
+      "title": "Vikram",
+      "year": 2022,
+      "decade": "2020s",
+      "director": "Lokesh Kanagaraj",
+      "writers": [
+        "Lokesh Kanagaraj",
+        "Rathna Kumar"
+      ],
+      "cast": [
+        {
+          "name": "Kamal Haasan",
+          "role": "Agent Vikram",
+          "celebrityId": "celeb-kamal"
+        },
+        {
+          "name": "Vijay Sethupathi",
+          "role": "Santhanam"
+        },
+        {
+          "name": "Fahadh Faasil",
+          "role": "Agent Amar",
+          "celebrityId": "celeb-fahadh"
+        },
+        {
+          "name": "Suriya",
+          "role": "Rolex (Cameo)"
+        }
+      ],
+      "country": "India",
+      "language": "Tamil",
+      "wikiTitle": "Vikram_(2022_film)",
+      "runtime": 175,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "A special investigator uncovers a ruthless drug syndicate while hunting masked vigilantes—leading straight into a ghost agent’s revenge.",
+      "trivia": "Officially launched the Lokesh Cinematic Universe (LCU) connecting Kaithi, Vikram, and Leo.",
+      "boxOffice": "₹432 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F9%2F93%2FVikram_2022_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#312E81",
+      "dailyRank": 5,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 100% Fresh · 1 Watch Room takes.",
+      "tierVotes": {
+        "S": 54,
+        "A": 24,
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.7,
+      "source": "curated",
+      "createdAt": "2025-02-03T10:00:00Z"
+    },
+    {
+      "id": "mov-kgf2",
+      "title": "K.G.F: Chapter 2",
+      "year": 2022,
+      "decade": "2020s",
+      "director": "Prashanth Neel",
+      "writers": [
+        "Prashanth Neel"
+      ],
+      "cast": [
+        {
+          "name": "Yash",
+          "role": "Raja Krishnappa Bairya / Rocky",
+          "celebrityId": "celeb-yash"
+        },
+        {
+          "name": "Sanjay Dutt",
+          "role": "Adheera"
+        },
+        {
+          "name": "Raveena Tandon",
+          "role": "Ramika Sen"
+        },
+        {
+          "name": "Srinidhi Shetty",
+          "role": "Reena Desai"
+        }
+      ],
+      "country": "India",
+      "language": "Kannada",
+      "wikiTitle": "KGF:_Chapter_2",
+      "runtime": 168,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Having claimed the blood-soaked goldfields of Kolar, Rocky must fend off ruthless enemies Adheera and Prime Minister Ramika Sen.",
+      "trivia": "First Kannada film in history to cross ₹1,000 crore at the global box office.",
+      "boxOffice": "₹1,250 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fd0%2FK.G.F_Chapter_2.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#854D0E",
+      "dailyRank": 10,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 85% Fresh · 1 Watch Room takes.",
+      "tierVotes": {
+        "S": 51,
+        "A": 27,
+        "B": 7,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.5,
+      "source": "curated",
+      "createdAt": "2025-02-04T10:00:00Z"
+    },
+    {
+      "id": "mov-spider-verse",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "decade": "2010s",
+      "director": "Bob Persichetti, Peter Ramsey & Rodney Rothman",
+      "writers": [
+        "Phil Lord",
+        "Rodney Rothman"
+      ],
+      "cast": [
+        {
+          "name": "Shameik Moore",
+          "role": "Miles Morales (voice)"
+        },
+        {
+          "name": "Jake Johnson",
+          "role": "Peter B. Parker (voice)"
+        },
+        {
+          "name": "Hailee Steinfeld",
+          "role": "Gwen Stacy (voice)"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "wikiTitle": "Spider-Man:_Into_the_Spider-Verse",
+      "runtime": 117,
+      "mpaaRating": "PG",
+      "genres": [
+        "Superhero",
+        "Animation",
+        "Action"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "Animated & Indie",
+      "synopsis": "Brooklyn teen Miles Morales teams up with Spider-People from across dimensions to stop Kingpin’s collider from tearing reality apart.",
+      "trivia": "Miles animates on 12 fps until he masters his leap of faith and joins Peter at full 24 fps.",
+      "boxOffice": "$384M Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Ff%2Ffa%2FSpider-Man_Into_the_Spider-Verse_poster.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#C81E2B",
+      "dailyRank": 9,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 86% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 58,
+        "A": 19,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.6,
+      "source": "curated",
+      "createdAt": "2025-01-19T10:00:00Z"
+    },
+    {
+      "id": "mov-manjummel",
+      "title": "Manjummel Boys",
+      "year": 2024,
+      "decade": "2020s",
+      "director": "Chidambaram",
+      "writers": [
+        "Chidambaram"
+      ],
+      "cast": [
+        {
+          "name": "Soubin Shahir",
+          "role": "Siju David / Kuttan"
+        },
+        {
+          "name": "Sreenath Bhasi",
+          "role": "Subhash"
+        },
+        {
+          "name": "Balu Varghese",
+          "role": "Sixen"
+        },
+        {
+          "name": "Ganapathi S. Poduval",
+          "role": "Krishnakumar"
+        }
+      ],
+      "country": "India",
+      "language": "Malayalam",
+      "wikiTitle": "Manjummel_Boys",
+      "runtime": 135,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Survival",
+        "Adventure",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Based on a true 2006 rescue, a tight-knit group of friends from Kochi risks everything when one falls deep inside the treacherous Guna Caves.",
+      "trivia": "Inspired by real-life friends from Manjummel and scored with Kamal Haasan’s classic \"Kanmani Anbodu\".",
+      "boxOffice": "₹242 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F9%2F99%2FManjummel_Boys_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#14532D",
+      "dailyRank": 7,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 100% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 47,
+        "A": 24,
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.6,
+      "source": "curated",
+      "createdAt": "2025-02-06T10:00:00Z"
+    },
+    {
+      "id": "mov-3-idiots",
+      "title": "3 Idiots",
+      "year": 2009,
+      "decade": "2000s",
+      "director": "Rajkumar Hirani",
+      "writers": [
+        "Abhijat Joshi",
+        "Rajkumar Hirani"
+      ],
+      "cast": [
+        {
+          "name": "Aamir Khan",
+          "role": "Rancho",
+          "celebrityId": "celeb-aamir"
+        },
+        {
+          "name": "R. Madhavan",
+          "role": "Farhan Qureshi"
+        },
+        {
+          "name": "Sharman Joshi",
+          "role": "Raju Rastogi"
+        },
+        {
+          "name": "Kareena Kapoor",
+          "role": "Pia Sahastrabuddhe"
+        }
+      ],
+      "country": "India",
+      "language": "Hindi",
+      "wikiTitle": "3_Idiots",
+      "runtime": 170,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Two friends search for their long-lost college genius buddy who taught them to chase excellence instead of grades.",
+      "trivia": "Broke international records across South Korea, Japan, and China as a beloved comfort classic.",
+      "boxOffice": "₹460 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fd%2Fdf%2F3_idiots_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#1D4ED8",
+      "dailyRank": 6,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 100% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 56,
+        "A": 19,
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.6,
+      "source": "curated",
+      "createdAt": "2025-01-15T10:00:00Z"
+    },
+    {
+      "id": "mov-dune-two",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "decade": "2020s",
+      "director": "Denis Villeneuve",
+      "writers": [
+        "Denis Villeneuve",
+        "Jon Spaihts"
+      ],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": "Paul Atreides"
+        },
+        {
+          "name": "Zendaya",
+          "role": "Chani",
+          "celebrityId": "celeb-zendaya"
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Lady Jessica"
+        },
+        {
+          "name": "Javier Bardem",
+          "role": "Stilgar"
+        }
+      ],
+      "country": "USA / Canada",
+      "language": "English",
+      "wikiTitle": "Dune:_Part_Two",
+      "runtime": 166,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Paul Atreides unites with Chani and the Fremen to wage war on House Harkonnen while confronting visions of a terrifying holy war.",
+      "trivia": "The Giedi Prime gladiator arena was filmed using custom infrared monochrome optics.",
+      "boxOffice": "$714M Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F5%2F52%2FDune_Part_Two_poster.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#92400E",
+      "dailyRank": 11,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 86% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 49,
+        "A": 26,
+        "B": 5,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.6,
+      "source": "curated",
+      "createdAt": "2025-02-01T10:00:00Z"
+    },
+    {
+      "id": "mov-minnal-murali",
+      "title": "Minnal Murali",
+      "year": 2021,
+      "decade": "2020s",
+      "director": "Basil Joseph",
+      "writers": [
+        "Arun Anirudhan",
+        "Justin Mathew"
+      ],
+      "cast": [
+        {
+          "name": "Tovino Thomas",
+          "role": "Jaison / Minnal Murali"
+        },
+        {
+          "name": "Guru Somasundaram",
+          "role": "Shibu"
+        },
+        {
+          "name": "Aju Varghese",
+          "role": "Siby Pothan"
+        }
+      ],
+      "country": "India",
+      "language": "Malayalam",
+      "wikiTitle": "Minnal_Murali",
+      "runtime": 158,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Superhero",
+        "Action",
+        "Comedy"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "Animated & Indie",
+      "synopsis": "A small-town tailor in 1990s Kerala is struck by freak lightning and wakes up with superpowers—just as a broken-hearted rival gains the exact same gift.",
+      "trivia": "Won widespread praise as one of India’s most grounded, humorous, and emotionally resonant superhero origins.",
+      "boxOffice": "Global Streaming Hit",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fb%2Fbf%2FMinnal_Murali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#7F1D1D",
+      "dailyRank": 13,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 82% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 36,
+        "A": 31,
+        "B": 6,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.2,
+      "source": "curated",
+      "createdAt": "2025-02-05T10:00:00Z"
+    },
+    {
+      "id": "mov-jawan",
+      "title": "Jawan",
+      "year": 2023,
+      "decade": "2020s",
+      "director": "Atlee",
+      "writers": [
+        "Atlee",
+        "S. Ramanagirivasan"
+      ],
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "role": "Vikram Rathore / Azad",
+          "celebrityId": "celeb-srk"
+        },
+        {
+          "name": "Nayanthara",
+          "role": "Narmada Rai"
+        },
+        {
+          "name": "Vijay Sethupathi",
+          "role": "Kalee Gaikwad"
+        },
+        {
+          "name": "Deepika Padukone",
+          "role": "Aishwarya Rathore",
+          "celebrityId": "celeb-deepika"
+        }
+      ],
+      "country": "India",
+      "language": "Hindi",
+      "wikiTitle": "Jawan_(film)",
+      "runtime": 169,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "A prison warden leads a squad of fearless women to hijack corrupt systems and fulfill a decades-old promise of justice.",
+      "trivia": "Crossed ₹1,148 crore globally to become one of Hindi cinema’s biggest theatrical events.",
+      "boxOffice": "₹1,148 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F3%2F39%2FJawan_film_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#B91C1C",
+      "dailyRank": 17,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier A · 79% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 29,
+        "A": 34,
+        "B": 10,
+        "C": 2,
+        "D": 0
+      },
+      "imdbBaselineScore": 7.9,
+      "source": "curated",
+      "createdAt": "2025-02-07T10:00:00Z"
+    },
+    {
+      "id": "mov-kalki",
+      "title": "Kalki 2898 AD",
+      "year": 2024,
+      "decade": "2020s",
+      "director": "Nag Ashwin",
+      "writers": [
+        "Nag Ashwin"
+      ],
+      "cast": [
+        {
+          "name": "Prabhas",
+          "role": "Bhairava / Karna",
+          "celebrityId": "celeb-prabhas"
+        },
+        {
+          "name": "Amitabh Bachchan",
+          "role": "Ashwatthama"
+        },
+        {
+          "name": "Kamal Haasan",
+          "role": "Supreme Yaskin",
+          "celebrityId": "celeb-kamal"
+        },
+        {
+          "name": "Deepika Padukone",
+          "role": "SUM-80",
+          "celebrityId": "celeb-deepika"
+        }
+      ],
+      "country": "India",
+      "language": "Telugu",
+      "wikiTitle": "Kalki_2898_AD",
+      "runtime": 180,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Sci-Fi",
+        "Superhero",
+        "Mythology"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "Animated & Indie",
+      "synopsis": "In the dystopian city of Kashi in 2898 AD, a roguish bounty hunter crosses paths with the immortal warrior Ashwatthama protecting humanity’s last hope.",
+      "trivia": "Features custom-built futuristic Bujji vehicle engineered specifically for live-action stunt filming.",
+      "boxOffice": "₹1,042 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F4%2F4c%2FKalki_2898_AD.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#581C87",
+      "dailyRank": 15,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 81% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 33,
+        "A": 29,
+        "B": 11,
+        "C": 2,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.1,
+      "source": "curated",
+      "createdAt": "2025-02-08T10:00:00Z"
+    },
+    {
+      "id": "mov-leo",
+      "title": "Leo",
+      "year": 2023,
+      "decade": "2020s",
+      "director": "Lokesh Kanagaraj",
+      "writers": [
+        "Lokesh Kanagaraj",
+        "Rathna Kumar"
+      ],
+      "cast": [
+        {
+          "name": "Vijay",
+          "role": "Parthiban / Leo Das",
+          "celebrityId": "celeb-vijay"
+        },
+        {
+          "name": "Trisha Krishnan",
+          "role": "Sathya",
+          "celebrityId": "celeb-trisha"
+        },
+        {
+          "name": "Sanjay Dutt",
+          "role": "Antony Das"
+        },
+        {
+          "name": "Arjun Sarja",
+          "role": "Harold Das"
+        }
+      ],
+      "country": "India",
+      "language": "Tamil",
+      "wikiTitle": "Leo_(2023_Indian_film)",
+      "runtime": 164,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "A mild-mannered cafe owner in Himachal Pradesh becomes a local hero after stopping a robbery—drawing ruthless gangsters who claim he is Leo Das.",
+      "trivia": "The cafe fight sequence was choreographed as a gritty single-location stunt setpiece.",
+      "boxOffice": "₹620 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F75%2FLeo_%25282023_Indian_film%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#7F1D1D",
+      "dailyRank": 18,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier A · 78% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 24,
+        "A": 33,
+        "B": 14,
+        "C": 3,
+        "D": 0
+      },
+      "imdbBaselineScore": 7.8,
+      "source": "curated",
+      "createdAt": "2025-02-08T12:00:00Z"
+    },
+    {
+      "id": "mov-drishyam",
+      "title": "Drishyam",
+      "year": 2013,
+      "decade": "2010s",
+      "director": "Jeethu Joseph",
+      "writers": [
+        "Jeethu Joseph"
+      ],
+      "cast": [
+        {
+          "name": "Mohanlal",
+          "role": "Georgekutty",
+          "celebrityId": "celeb-mohanlal"
+        },
+        {
+          "name": "Meena",
+          "role": "Rani George"
+        },
+        {
+          "name": "Asha Sharath",
+          "role": "IG Geetha Prabhakar"
+        }
+      ],
+      "country": "India",
+      "language": "Malayalam",
+      "wikiTitle": "Drishyam",
+      "runtime": 160,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "A movie-loving cable operator constructs an airtight alibi to shield his family after an accidental crime threatens everything they hold dear.",
+      "trivia": "Remade into Hindi, Tamil, Telugu, Kannada, Sinhala, and Mandarin Chinese due to its airtight twist.",
+      "boxOffice": "₹75 Cr Landmark Hit",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F9%2F9e%2FDrishyamMovie.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#1E3A5F",
+      "dailyRank": 8,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 85% Fresh · 1 Watch Room takes.",
+      "tierVotes": {
+        "S": 44,
+        "A": 21,
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.5,
+      "source": "curated",
+      "createdAt": "2025-01-20T10:00:00Z"
+    },
+    {
+      "id": "mov-iron-man",
+      "title": "Iron Man",
+      "year": 2008,
+      "decade": "2000s",
+      "director": "Jon Favreau",
+      "writers": [
+        "Mark Fergus",
+        "Hawk Ostby"
+      ],
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Tony Stark / Iron Man",
+          "celebrityId": "celeb-rdj"
+        },
+        {
+          "name": "Gwyneth Paltrow",
+          "role": "Pepper Potts"
+        },
+        {
+          "name": "Jeff Bridges",
+          "role": "Obadiah Stane"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "wikiTitle": "Iron_Man_(2008_film)",
+      "runtime": 126,
+      "mpaaRating": "PG-13",
+      "genres": [
+        "Superhero",
+        "Action",
+        "Sci-Fi"
+      ],
+      "isSuperhero": true,
+      "superheroUniverse": "MCU",
+      "synopsis": "After surviving capture, billionaire inventor Tony Stark builds a high-tech armored suit and confronts corruption inside his own empire.",
+      "trivia": "\"I am Iron Man\" at the finale press conference was famously improvised on set.",
+      "boxOffice": "$585M Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F02%2FIron_Man_%25282008_film%2529_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#991B1B",
+      "dailyRank": 16,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier A · 80% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 31,
+        "A": 39,
+        "B": 9,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8,
+      "source": "curated",
+      "createdAt": "2025-01-16T10:00:00Z"
+    },
+    {
+      "id": "mov-baahubali2",
+      "title": "Baahubali 2: The Conclusion",
+      "year": 2017,
+      "decade": "2010s",
+      "director": "S. S. Rajamouli",
+      "writers": [
+        "V. Vijayendra Prasad",
+        "S. S. Rajamouli"
+      ],
+      "cast": [
+        {
+          "name": "Prabhas",
+          "role": "Amarendra & Mahendra Baahubali",
+          "celebrityId": "celeb-prabhas"
+        },
+        {
+          "name": "Rana Daggubati",
+          "role": "Bhallaladeva"
+        },
+        {
+          "name": "Anushka Shetty",
+          "role": "Devasena"
+        }
+      ],
+      "country": "India",
+      "language": "Telugu",
+      "wikiTitle": "Baahubali_2:_The_Conclusion",
+      "runtime": 167,
+      "mpaaRating": "Not Rated",
+      "genres": [
+        "Epic",
+        "Action",
+        "Drama"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Mahendra Baahubali learns the heroic tragedy of his father Amarendra and answers why loyal Kattappa struck the fatal blow.",
+      "trivia": "Answered the single biggest cliffhanger question in Indian pop culture (\"Why did Kattappa kill Baahubali?\").",
+      "boxOffice": "₹1,810 Cr Worldwide",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F9%2F93%2FBaahubali_2_The_Conclusion_poster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#78350F",
+      "dailyRank": 12,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 84% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 52,
+        "A": 24,
+        "B": 5,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.4,
+      "source": "curated",
+      "createdAt": "2025-01-18T10:00:00Z"
+    },
+    {
+      "id": "mov-shawshank",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "decade": "1990s",
+      "director": "Frank Darabont",
+      "writers": [
+        "Frank Darabont",
+        "Stephen King"
+      ],
+      "cast": [
+        {
+          "name": "Tim Robbins",
+          "role": "Andy Dufresne"
+        },
+        {
+          "name": "Morgan Freeman",
+          "role": "Ellis Boyd \"Red\" Redding"
+        },
+        {
+          "name": "Bob Gunton",
+          "role": "Warden Norton"
+        }
+      ],
+      "country": "USA",
+      "language": "English",
+      "wikiTitle": "The_Shawshank_Redemption",
+      "runtime": 142,
+      "mpaaRating": "R",
+      "genres": [
+        "Drama",
+        "Classic"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "Over two decades inside Shawshank State Penitentiary, quiet banker Andy Dufresne builds an unforgettable friendship with Red.",
+      "trivia": "Consistently tops global all-time viewer polls for over 25 years.",
+      "boxOffice": "Perennial #1 Classic",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F8%2F81%2FShawshankRedemptionMoviePoster.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#1E3A5F",
+      "dailyRank": 3,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 93% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 65,
+        "A": 12,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "imdbBaselineScore": 9.3,
+      "source": "curated",
+      "createdAt": "2025-01-08T10:00:00Z"
+    },
+    {
+      "id": "mov-blade-runner",
+      "title": "Blade Runner",
+      "year": 1982,
+      "decade": "1980s",
+      "director": "Ridley Scott",
+      "writers": [
+        "Hampton Fancher",
+        "David Peoples"
+      ],
+      "cast": [
+        {
+          "name": "Harrison Ford",
+          "role": "Rick Deckard"
+        },
+        {
+          "name": "Rutger Hauer",
+          "role": "Roy Batty"
+        },
+        {
+          "name": "Sean Young",
+          "role": "Rachael"
+        }
+      ],
+      "country": "USA / UK",
+      "language": "English",
+      "wikiTitle": "Blade_Runner",
+      "runtime": 117,
+      "mpaaRating": "R",
+      "genres": [
+        "Sci-Fi",
+        "Neo-Noir"
+      ],
+      "isSuperhero": false,
+      "superheroUniverse": null,
+      "synopsis": "In rain-drenched 2019 Los Angeles, blade runner Rick Deckard hunts down four bio-engineered replicants seeking more life.",
+      "trivia": "Rutger Hauer wrote the iconic \"Tears in rain\" lines the night before shooting.",
+      "boxOffice": "$41M + Cult Classic",
+      "posterUrl": "/api/media/proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F9%2F9f%2FBlade_Runner_%25281982_poster%2529.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dparser%26utm_content%3Dthumbnail_unscaled",
+      "accentPalette": "#7C2D12",
+      "dailyRank": 14,
+      "dailyRankDelta": 0,
+      "dailyBuzzNote": "Tier S · 81% Fresh · 0 Watch Room takes.",
+      "tierVotes": {
+        "S": 38,
+        "A": 29,
+        "B": 8,
+        "C": 1,
+        "D": 0
+      },
+      "imdbBaselineScore": 8.1,
+      "source": "curated",
+      "createdAt": "2025-01-05T10:00:00Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "movieId": "mov-dark-knight",
+      "authorType": "critic",
+      "authorName": "Maya Lin-Vance",
+      "authorHandle": "@mayareels",
+      "score": 9.6,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Extra Butter Worthy",
+        "Pure Aura",
+        "Masterpiece"
+      ],
+      "headline": "Quit your job and rewatch this—Ledger turns chaos into pure art",
+      "body": "Nolan strips away comic-book weightlessness and treats Gotham as a pressure cooker. Even 18 years later, the GCPD interrogation room crackles like live wire.",
+      "hasSpoilers": false,
+      "helpfulCount": 44,
+      "createdAt": "2025-02-10T18:20:00Z"
+    },
+    {
+      "id": "rev-2",
+      "movieId": "mov-rrr",
+      "authorType": "community",
+      "authorName": "Karthik Rao",
+      "authorHandle": "@karthikpopcorn",
+      "score": 9.4,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Theater Roof Blown Off",
+        "Bromance Gold"
+      ],
+      "headline": "Rajamouli treats physics like a polite suggestion and it rules",
+      "body": "From Ram Charan’s 1-vs-1000 intro to Bheem leaping out of a truck full of wild animals, RRR never drops below 110% pure cinema joy.",
+      "hasSpoilers": false,
+      "helpfulCount": 51,
+      "createdAt": "2025-02-12T15:10:00Z"
+    },
+    {
+      "id": "rev-3",
+      "movieId": "mov-kantara",
+      "authorType": "community",
+      "authorName": "Ananya Hegde",
+      "authorHandle": "@ananyakarnataka",
+      "score": 9.5,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Goosebumps Guarantee",
+        "Folklore Genius"
+      ],
+      "headline": "The final 20 minutes physically pinned our theater to our seats",
+      "body": "Rishab Shetty builds a grounded coastal village drama and then unleashes \"Varaha Roopam\" at full volume. Zero notes, pure adrenaline.",
+      "hasSpoilers": false,
+      "helpfulCount": 48,
+      "createdAt": "2025-02-13T11:30:00Z"
+    },
+    {
+      "id": "rev-4",
+      "movieId": "mov-vikram",
+      "authorType": "community",
+      "authorName": "Siddharth M.",
+      "authorHandle": "@sidlcu",
+      "score": 9.1,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Anirudh Banger",
+        "Interval Chaos"
+      ],
+      "headline": "Kamal Haasan, Fahadh, and Anirudh’s synth bass woke up the whole street",
+      "body": "The interval block alone deserves its own museum exhibit—and then Rolex walks in for three minutes and steals the year.",
+      "hasSpoilers": false,
+      "helpfulCount": 39,
+      "createdAt": "2025-02-14T14:20:00Z"
+    },
+    {
+      "id": "rev-5",
+      "movieId": "mov-manjummel",
+      "authorType": "critic",
+      "authorName": "Maya Lin-Vance",
+      "authorHandle": "@mayareels",
+      "score": 9.3,
+      "verdict": "fresh",
+      "vibeTags": [
+        "Friendship Tears",
+        "Claustrophobic Tension"
+      ],
+      "headline": "You hold your breath for two hours, then ugly-cry to Kanmani Anbodu",
+      "body": "Chidambaram shoots the Guna Caves so viscerally you feel damp rock on your shoulders. Pure brotherhood, zero artificial melodrama.",
+      "hasSpoilers": false,
+      "helpfulCount": 36,
+      "createdAt": "2025-02-15T19:00:00Z"
+    },
+    {
+      "id": "rev-6",
+      "movieId": "mov-3-idiots",
+      "authorType": "community",
+      "authorName": "Rohan Kapoor",
+      "authorHandle": "@rohanreels",
+      "score": 9.4,
+      "verdict": "fresh",
+      "vibeTags": [
+        "All Is Well",
+        "Cry + Laugh Combo"
+      ],
+      "headline": "Still cures Sunday scaries better than any therapy session",
+      "body": "Chatur’s speech still makes me laugh until my ribs hurt, and Rancho’s philosophy holds up effortlessly.",
+      "hasSpoilers": false,
+      "helpfulCount": 42,
+      "createdAt": "2025-02-16T09:15:00Z"
+    }
+  ],
+  "reviewReplies": [
+    {
+      "id": "rep-1",
+      "movieId": "mov-rrr",
+      "reviewId": "rev-2",
+      "authorName": "Meera Nair",
+      "text": "That bridge handshake over the river is genuinely the cleanest bromance visual of the decade!",
+      "helpfulCount": 15,
+      "createdAt": "2025-02-12T17:00:00Z"
+    },
+    {
+      "id": "rep-2",
+      "movieId": "mov-kantara",
+      "reviewId": "rev-3",
+      "authorName": "Vikram Bhat",
+      "text": "That scream right before Varaha Roopam kicked in gave everyone in the back row literal chills.",
+      "helpfulCount": 19,
+      "createdAt": "2025-02-13T14:15:00Z"
+    }
+  ],
+  "watchRoomMessages": [
+    {
+      "id": "wrm-1",
+      "movieId": "mov-dark-knight",
+      "parentId": null,
+      "topic": "Ending Explained",
+      "authorName": "Marcus Chen",
+      "message": "Batman taking the blame for Harvey Dent only lands because Gordon knows Bruce’s true sacrifice.",
+      "upvotes": 28,
+      "createdAt": "2025-02-14T19:00:00Z"
+    },
+    {
+      "id": "wrm-2",
+      "movieId": "mov-vikram",
+      "parentId": null,
+      "topic": "Favorite Scene",
+      "authorName": "Arjun K.",
+      "message": "Agent Vikram taking off the mask in front of Amar while the baby monitor clicks on—unbeatable!",
+      "upvotes": 34,
+      "createdAt": "2025-02-15T12:10:00Z"
+    },
+    {
+      "id": "wrm-3",
+      "movieId": "mov-kgf2",
+      "parentId": null,
+      "topic": "Hot Take",
+      "authorName": "Pranav Gowda",
+      "message": "Rocky driving a vintage Mustang straight into a police station just to say \"Violence doesn’t like me, I avoid... but violence likes me\" is peak comedy-swagger.",
+      "upvotes": 41,
+      "createdAt": "2025-02-16T18:20:00Z"
+    },
+    {
+      "id": "wrm-4",
+      "movieId": "mov-drishyam",
+      "parentId": null,
+      "topic": "Ending Explained",
+      "authorName": "Nikhil Menon",
+      "message": "The newly constructed police station reveal at the very end made the whole theater gasp out loud.",
+      "upvotes": 37,
+      "createdAt": "2025-02-17T20:10:00Z"
+    }
+  ]
+}
